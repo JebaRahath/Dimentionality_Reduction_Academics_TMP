@@ -41,8 +41,6 @@ Raw academic grade averages often mask subtle inter-disciplinary trade-offs—su
 ├── outputs/
 │   ├── figures/                                    # Saved high-resolution PNG charts
 │   └── tables/                                     # Saved CSVs (variance, loadings, projections, tuning)
-├── presentation/
-│   └── Uncovering_Academic_Profiles_Presentation.pptx
 ├── src/
 │   └── utils.py                                    # Modular data loading, validation & scaling helpers
 ├── requirements.txt
